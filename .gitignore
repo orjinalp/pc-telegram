@@ -1,0 +1,41 @@
+# gizli / kişiye özel
+.env
+state.json
+state-*.json
+state*.json.*
+botlar/
+userbot/*.session
+userbot/*.session-journal
+userbot/hash.json
+
+# çalışma dosyaları
+gelen/
+giden/
+logs/
+yedek-*/
+*.bak*
+*.png
+node_modules/
+__pycache__/
+update.js
+botlar.json*
+
+# terminal modu: kişiye özel ayar/anahtar dosyaları ve derlenen yardımcı
+terminal/calisma/
+terminal/yaz.exe
+arama/*.wav
+arama/*.mp3
+arama/*.log
+arama/*.pcm
+
+# hayalet kullanım izleyicisinin durumu
+kota-izleyici.json
+gruplar/
+
+# geçici
+tmp/
+
+# proje grubu botu yalnız bu PC'de
+grup.mjs
+grup-hook.mjs
+userbot/grup.py
